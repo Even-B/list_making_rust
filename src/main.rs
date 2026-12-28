@@ -1,7 +1,9 @@
 /// This is the main class for the program. 
-mod input_handling;
+/// Version: 0.0.2
+/// Since: 0.0.1
+
+mod menu;
 
 fn main() {
-    input_handling::text_test();
-    input_handling::number_test();
+    menu::looping_menu();
 }
